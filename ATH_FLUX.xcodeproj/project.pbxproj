@@ -1,0 +1,297 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2 /* App.swift */; };
+		A3 /* ATHFluxLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4 /* ATHFluxLoginView.swift */; };
+		A5 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6 /* DesignSystem.swift */; };
+		A7 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8 /* MainTabView.swift */; };
+		A9 /* FileBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA /* FileBrowserView.swift */; };
+		AB /* LicenseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC /* LicenseManager.swift */; };
+		AD /* MaintenanceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE /* MaintenanceManager.swift */; };
+		AF /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0 /* Models.swift */; };
+		B1 /* ATHAPILicenseSDK.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2 /* ATHAPILicenseSDK.swift */; };
+		B3 /* SandboxAccessManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4 /* SandboxAccessManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A2 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		A4 /* ATHFluxLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ATHFluxLoginView.swift; sourceTree = "<group>"; };
+		A6 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		A8 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		AA /* FileBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileBrowserView.swift; sourceTree = "<group>"; };
+		AC /* LicenseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicenseManager.swift; sourceTree = "<group>"; };
+		AE /* MaintenanceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceManager.swift; sourceTree = "<group>"; };
+		B0 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B2 /* ATHAPILicenseSDK.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ATHAPILicenseSDK.swift; sourceTree = "<group>"; };
+		B4 /* SandboxAccessManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandboxAccessManager.swift; sourceTree = "<group>"; };
+		B5 /* ATHFlux.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ATHFlux.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B7 = {
+			isa = PBXGroup;
+			children = (
+				B8 /* ThreeOneOSSix */,
+				B5 /* ATHFlux.app */,
+			);
+			sourceTree = "<group>";
+		};
+		B8 /* ThreeOneOSSix */ = {
+			isa = PBXGroup;
+			children = (
+				A2 /* App.swift */,
+				AC /* LicenseManager.swift */,
+				AE /* MaintenanceManager.swift */,
+				B9 /* views */,
+				BA /* Models */,
+				BB /* Services */,
+			);
+			path = ThreeOneOSSix;
+			sourceTree = "<group>";
+		};
+		B9 /* views */ = {
+			isa = PBXGroup;
+			children = (
+				A4 /* ATHFluxLoginView.swift */,
+				A6 /* DesignSystem.swift */,
+				A8 /* MainTabView.swift */,
+				AA /* FileBrowserView.swift */,
+			);
+			path = views;
+			sourceTree = "<group>";
+		};
+		BA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B0 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BB /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B2 /* ATHAPILicenseSDK.swift */,
+				B4 /* SandboxAccessManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BC /* ATHFlux */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BD /* Build configuration list for PBXNativeTarget "ATHFlux" */;
+			buildPhases = (
+				BE /* Sources */,
+				B6 /* Frameworks */,
+				BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ATHFlux;
+			productName = ATHFlux;
+			productReference = B5 /* ATHFlux.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					BC = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = C1 /* Build configuration list for PBXProject "ATH_FLUX" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B7;
+			productRefGroup = B7;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BC /* ATHFlux */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1 /* App.swift in Sources */,
+				A3 /* ATHFluxLoginView.swift in Sources */,
+				A5 /* DesignSystem.swift in Sources */,
+				A7 /* MainTabView.swift in Sources */,
+				A9 /* FileBrowserView.swift in Sources */,
+				AB /* LicenseManager.swift in Sources */,
+				AD /* MaintenanceManager.swift in Sources */,
+				AF /* Models.swift in Sources */,
+				B1 /* ATHAPILicenseSDK.swift in Sources */,
+				B3 /* SandboxAccessManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ath.flux.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ath.flux.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BD /* Build configuration list for PBXNativeTarget "ATHFlux" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C2 /* Debug */,
+				C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C1 /* Build configuration list for PBXProject "ATH_FLUX" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4 /* Debug */,
+				C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C0 /* Project object */;
+}

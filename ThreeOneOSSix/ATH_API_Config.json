@@ -1,0 +1,13 @@
+{
+  "brand": "ATH CHEAT",
+  "sdkVersion": "1.1.2",
+  "apiBaseUrl": "https://athcheat.shop",
+  "verifyEndpoint": "/api/sdk/verify",
+  "packageName": "ATH PROXY",
+  "packageToken": "8d137674755dd3a68cf1a48806196ab446044a593cb63e5f330da97902977a99",
+  "hmacSecret": "4e55976298df78de440ef9be7ff40fe99b3eadc7915e694a117a80e733b4602f",
+  "bundleId": "com.ath.proxy.ios",
+  "maxDevices": 1,
+  "injectPolicy": "allowed",
+  "maxDylibs": 3
+}
